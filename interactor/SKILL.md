@@ -1,6 +1,6 @@
 ---
 name: Interactor
-description: Create, configure, review, troubleshoot, and improve individual Interactors for business owners and teams. Use for an Interactor's configuration, customer-facing conversation behavior, and supported workflows, or for Interactor management CLI/API operations. Do not use for developing, debugging, or fixing the Interactor platform itself, including its application source code; general sales writing; or unrelated website development, payments, WhatsApp, forms, or scheduling tasks.
+description: Create, configure, review, troubleshoot, and improve individual Interactors for business owners and teams. Use for an Interactor's configuration, chat theme, customer-facing conversation behavior, and supported workflows, or for Interactor management CLI/API operations. Do not use for developing, debugging, or fixing the Interactor platform itself, including its application source code; general sales writing; or unrelated website development, payments, WhatsApp, forms, or scheduling tasks.
 ---
 
 # Interactor Platform
@@ -66,6 +66,11 @@ Before you start editing an Interactor, read `references/edit-interactor.md`.
 For changes to individual module items, use the item resource commands described
 in `references/item-resources.md`. They are the recommended way to create, edit,
 delete, or reorder items without replacing the complete list.
+
+## Chat themes
+
+Use the management CLI for theme changes. Read [Chat themes](references/themes.md)
+before designing or editing a theme. Use the browser for visual review.
 
 ## Designing Interactors
 
