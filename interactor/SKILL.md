@@ -9,11 +9,12 @@ Use this skill to help an agent manage Interactor for a business owner.
 
 ## Platform Overview
 
-Interactor is a platform where business owners (or individuals) can create and manage an AI chat bot called an Interactor. The Interactor talks to customers 24/7, answers common questions about the business, sets up appointments, accepts dynamic forms, searches products, and supports other owner-configured workflows.
+Interactor is a platform where business owners (or individuals) can create and manage an AI chat bot called an Interactor. Your Interactor talks to customers 24/7, answers common questions about the business, sets up appointments, accepts dynamic forms, searches products, and supports other owner-configured workflows.
 
 ## Brand And Naming
 
 - Always write `Interactor` as a capitalized proper noun in prose, including when referring to one configured instance. Use `Interactors` for the plural.
+- In English prose, use “Interactor” for the product and “your Interactor” or a possessive such as “the store’s Interactor” for a specific instance. Avoid “the Interactor” as a standalone noun.
 - Keep literal command names, package names, URLs, schema IDs, JSON fields, file names, and quoted owner text exactly as written.
 
 ## First steps
