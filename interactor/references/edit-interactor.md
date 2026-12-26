@@ -20,6 +20,8 @@ Follow these steps strictly:
 - When pausing, explain the concern, trade-off, and smallest proposed adjustment.
 
 7. Choose the narrowest write operation:
+   - For chat colors and styling, use a root `theme` patch as described in
+     [Chat themes](themes.md).
    - For an individual item create, update, delete, or reorder, use the item
      resource workflow in `references/item-resources.md`.
    - For module settings or an intentional full import/replace, use the root

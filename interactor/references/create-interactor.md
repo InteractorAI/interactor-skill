@@ -9,7 +9,7 @@ Follow these steps:
 3. Read `references/interactor-design.md` for best practices.
 4. Build a complete initial Interactor with useful modules rather than a thin shell. The final configuration must accurately reflect the business area or user's request.
 5. Omit `agentBehaviorInstructions` at this step. Platform generates initial behavior automatically for new Interactors.
-6. Create the Interactor with the CLI.
+6. Create the Interactor with the CLI. For a custom theme, follow [Chat themes](themes.md).
 7. Read the created Interactor back and show the overview to the user.
 
 ## References
