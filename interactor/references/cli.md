@@ -17,7 +17,7 @@ Verification steps:
 - Check if the CLI is already installed.
 - Check its version with `interactor-agent --version`.
 - If not, install it.
-- Upgrade when the installed version is older than 0.1.0.
+- Upgrade when the installed version is older than 0.2.0. Use the same package manager and installation scope.
 - If you encountered an issue during installation, ensure you configure your environment correctly and try again.
 - Only if installation didn't work: read `references/raw-api.md`.
 
@@ -29,7 +29,21 @@ Install the Interactor skill from GitHub into a local skills root:
 interactor-agent skills install <skills-root-path>
 ```
 
-The command installs the skill into `<skills-root-path>/interactor`. Use `--force` only when you want to replace an existing local copy.
+The command installs into `<skills-root-path>/interactor` and registers that location for updates. Each release uses the Git commit on the official skill repository's main branch as its version.
+
+## Update an existing skill
+
+For an older installation, upgrade the CLI once and run the following with the directory containing `interactor/`, including for a custom location.
+
+```bash
+interactor-agent skills update <skills-root-path>
+```
+
+After successful management commands the CLI checks at most once a day. It looks in registered roots and in `~/.codex/skills`, `~/.agents/skills` and `~/.claude/skills`. The update command checks immediately. Set `INTERACTOR_SKILL_AUTO_UPDATE=0` to disable automatic checks.
+
+- When the CLI reports an update on stderr, reread the installed skill and relevant references before continuing. Do not replay the previous action.
+- If the CLI reports local changes, leave the folder intact. Compare with the official skill and review how to merge the changes with the user. Never use `install --force` as an automatic fallback.
+- If a check fails, the management command may still have succeeded. Check its result independently. Retry the update command separately.
 
 ## Authentication
 

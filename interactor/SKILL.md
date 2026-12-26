@@ -36,7 +36,10 @@ Neither skill covers developing or fixing the Interactor platform itself.
 ### Platform management setup
 
 - Install CLI to work with the platform. Read `references/cli.md`.
-- Prefer the newest CLI version.
+- Use CLI 0.2.0 or newer for automatic skill updates. After an update notice,
+  reload the installed `SKILL.md` and relevant references before the next action.
+  If local edits block an update, preserve them and follow `references/cli.md`.
+  Do not repeat a completed command because the skill changed.
 - Connect to Interactor platform. If not logged in, finish the OAuth flow.
 - Explore all the references in this skill. Give the user a complete overview of what you can do, propose next steps.
 
