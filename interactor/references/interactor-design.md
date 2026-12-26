@@ -1,6 +1,6 @@
 # Interactor Design Best Practices
 
-Use this reference when designing the Interactor.
+Use this reference when designing an Interactor.
 
 ## Customer-Facing Goal
 
@@ -9,7 +9,7 @@ The customer-facing assistant should feel like the business is helping the custo
 Design for customers who may be in a hurry:
 
 - Use short, clear, engaging text.
-- Ask one question at a time in workflows and forms.
+- Give each workflow or form step a clear purpose.
 - Make labels easy to scan.
 - Use emojis in labels or titles when they improve clarity or warmth and fit the brand.
 - Refer to the business as "we" when speaking on behalf of the business.
@@ -25,7 +25,7 @@ Write as the business:
 
 ## Menus And Labels
 
-Menu items, also called customer shortcuts, should be short and action-oriented.
+Name each customer shortcut for the outcome the customer can expect. Prefer “Request a Call” over “Contact Us” when the team follows up. Use “Book a Call” when the customer can choose a time and book it directly.
 
 Labels must be short, action-oriented, and include emojis relevant to the action and business area unless the owner asks for something else. The shortcut messages under each item must be short and written the way real customers would phrase them.
 
@@ -63,9 +63,9 @@ Date time pickers overview:
 
 Step design best practices:
 
-- Design for mobile view.
-- Use discrete steps.
-- Keep max 3 small fields per step.
+- Match the customer's intent. If they ask for information, answer first. If they ask to start a form, open it directly when appropriate.
+- Keep the introduction short. On a phone, the form can push the opening message off screen. Put essential instructions in the step where customers need them.
+- Aim for up to three short fields per step. Keep related fields together when splitting them would make the form harder to complete.
 - Keep large fields in separate steps, such as date/time pickers or select lists with multiple options.
 
 Labels best practices:
@@ -73,6 +73,19 @@ Labels best practices:
 - Use placeholders as labels: "Your name", "Details".
 - For large fields, use the step title as label.
 - Only provide the actual `label` field for select lists if you keep them with other fields in a single step.
+
+### Contact details
+
+- Collect only the information the business needs. Preserve which fields the owner made optional.
+- Group related fields such as “Your name”, “Your email” and “Your phone”. Prefer one full-name field unless separate names are needed.
+- For a full address, consider a separate step. Match labels and validation to the countries served. An event location alone does not establish where attendees live.
+
+### Prices and confirmation
+
+- Make clear which choices replace one another and which add to the total. Keep optional paid extras unselected. If a single-choice list cannot be cleared, provide a way to decline the extra.
+- Show each price once per option. Check for duplicate amounts and misleading zero prices when the total depends on later selections.
+- Verify that the configured calculation supports any promised discount or cap. After display edits, compare saved prices and required fields with the original settings.
+- Confirm only what happened. A form submission alone does not establish that payment succeeded.
 
 ## Knowledge
 
@@ -191,3 +204,4 @@ Before finishing customer-facing configuration:
 - Services, products, and FAQs are specific.
 - Greeting gives useful next steps.
 - The experience avoids internal platform/tool language.
+- When a preview is available, inspect the mobile layout for clipped labels, repeated instructions and unnecessary scrolling. Distinguish what you saw on screen from what you verified in the saved configuration.
